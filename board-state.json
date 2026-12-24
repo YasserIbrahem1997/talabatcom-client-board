@@ -81,15 +81,15 @@
     "A49": true,
     "A50": true,
     "A51": true,
-    "A52": false,
-    "A53": false,
-    "A54": false,
-    "A55": false,
-    "A56": false,
-    "A57": false,
-    "A58": false,
-    "A59": false,
-    "A60": false,
-    "A61": false
+    "A52": true,
+    "A53": true,
+    "A54": true,
+    "A55": true,
+    "A56": true,
+    "A57": true,
+    "A58": true,
+    "A59": true,
+    "A60": true,
+    "A61": true
   }
 }
